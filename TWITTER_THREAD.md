@@ -130,7 +130,7 @@ Base experiment failed. Admit it. Move on.
 ---
 
 11/ Full analysis with data:
-https://github.com/Tyche1107/jpmd-base-opportunity
+https://github.com/Adeline117/jpmd-base-opportunity
 
 Why permissioned tokens can't compete on public blockchains.
 
@@ -249,7 +249,7 @@ If you're building institutional products:
 ---
 
 9/ Full data analysis:
-https://github.com/Tyche1107/jpmd-base-opportunity
+https://github.com/Adeline117/jpmd-base-opportunity
 
 On-chain ecosystem data.
 Opportunity cost quantification.
